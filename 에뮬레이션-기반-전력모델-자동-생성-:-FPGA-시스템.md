@@ -8,7 +8,7 @@
 
 [ 시스템 구조 ]
 
-<img src="https://user-images.githubusercontent.com/37929855/41331882-5e697f94-6f16-11e8-84cb-65da3cba3e09.jpg">
+<img src="https://user-images.githubusercontent.com/37929855/41332303-46367312-6f18-11e8-92f9-70a27856477f.jpg">
 
 ① : 사용자 Custom IP
 
@@ -84,17 +84,24 @@
 &nbsp;
 
 [ Avalon-MM Slave ]
-    * 사용자 Custom IP 모듈에 구현하는 인터페이스
-    * Custom IP에 대한 Write, Custom IP로부터 Read 기능 수행
-	 
+
+* 사용자 Custom IP 모듈에 구현하는 인터페이스
+* Custom IP에 대한 Write, Custom IP로부터 Read 기능 수행
+
+<img src="https://user-images.githubusercontent.com/37929855/41331887-658397f6-6f16-11e8-967b-5efba5b60a4e.jpg" width="650">
+
 그림 2. 간단한 Avalon-MM Slave Interface 구성
-	 
+
+<img src="https://user-images.githubusercontent.com/37929855/41331897-7048cfc6-6f16-11e8-90b5-c676a39cfe2d.jpg" width="500">
+ 
 그림 3. 사용자 Custom IP Core Datapath 예제
 
 &nbsp;
 
 [ 데이터 전송 경로 ]
-		 
+
+<img src="https://user-images.githubusercontent.com/37929855/41332500-19d2b4ec-6f19-11e8-8069-a533e549e6c0.jpg" width="500">
+ 
 그림 4. 데이터 전송 경로
 
 * 전송 데이터 이동 경로 :
@@ -123,7 +130,9 @@
     * Altera사에서 제공하는 모듈 제어 API 함수 이용
         * 이더넷 패킷 생성 및 전송, 메모리 접근 등
         * 알고리즘 :
-			 
+
+<img src="https://user-images.githubusercontent.com/37929855/41332502-1d0cee7a-6f19-11e8-988e-24c2aaf12565.jpg" width="500">
+		 
 그림 5. Software Application 알고리즘
 
 
