@@ -1,3 +1,6 @@
+[데이터 전송 경로](https://github.com/mh9840/automo_pc/wiki/%EC%97%90%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98-%EA%B8%B0%EB%B0%98-%EC%A0%84%EB%A0%A5%EB%AA%A8%EB%8D%B8-%EC%9E%90%EB%8F%99-%EC%83%9D%EC%84%B1-:-FPGA-%EC%8B%9C%EC%8A%A4%ED%85%9C#-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%86%A1-%EA%B2%BD%EB%A1%9C-)
+
+
 ### **[ 시스템 목적 ]**
 
 * 사용자의 Custom IP 모듈로부터 받은 데이터를 Ethernet(이더넷) 통신으로 Host PC로 전송하는 하드웨어 시스템 구현.
