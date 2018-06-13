@@ -4,11 +4,19 @@
 * FPGA 보드는 Altera사의 DE2-115 FPGA Development and Education Board를 사용.
 * 시스템 제어는 Altera Monitor Program의 Terminal Interface를 통해 수행.
 
+&nbsp;
+
 [ 시스템 구조 ]
- 
-		① : 사용자 Custom IP
-		② : 이더넷 통신을 위한 모듈 
+
+<img src="https://user-images.githubusercontent.com/37929855/41331882-5e697f94-6f16-11e8-84cb-65da3cba3e09.jpg">
+
+① : 사용자 Custom IP
+
+② : 이더넷 통신을 위한 모듈
+
 그림 1. 시스템 다이어그램
+
+&nbsp;
 
 [ 시스템 구성 ]
 
@@ -29,6 +37,8 @@ FPGA의 PHY Device를 통한 Ethernet 통신
 	PHY Chip	: Marvell 88E1111
 
 	Ethernet Port	: RJ45 Connector
+
+&nbsp;
 
 [ 사용 IP Core ]	
 
@@ -106,6 +116,8 @@ ALTDDIO_OUT (DDIO_OUT)
 
 		모듈 내 레지스터 변수들에 접근 – Read/Write.
 
+&nbsp;
+
 [ Avalon-MM Slave ]
 
 	사용자 Custom IP 모듈에 구현하는 인터페이스
@@ -119,9 +131,7 @@ ALTDDIO_OUT (DDIO_OUT)
 		 
 그림 3. 사용자 Custom IP Core Datapath 예제
 
-
-
-
+&nbsp;
 
 [ 데이터 전송 경로 ]
 		 
@@ -146,6 +156,8 @@ ALTDDIO_OUT (DDIO_OUT)
 	3 수신한 이더넷 패킷으로부터 데이터 추출
 
 	4 Nios II Processor를 거쳐 데이터 저장
+
+&nbsp;
 
 [ 사용자 인터페이스 ]
 
